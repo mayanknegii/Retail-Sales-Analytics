@@ -1,0 +1,301 @@
+order_id,date,product,category,region,quantity,unit_price,unit_cost
+DEMO-0001,2025-01-13,Pen Set,Stationery,East,4,180,90
+DEMO-0002,2025-03-13,Water Bottle,Home,North,2,450,250
+DEMO-0003,2025-01-17,Headphones,Electronics,North,2,1200,800
+DEMO-0004,2025-04-30,Water Bottle,Home,North,4,450,250
+DEMO-0005,2025-04-23,Headphones,Electronics,West,5,1200,800
+DEMO-0006,2025-03-23,Notebook,Stationery,West,6,120,65
+DEMO-0007,2025-03-21,USB Cable,Electronics,South,6,299,150
+DEMO-0008,2025-02-17,Pen Set,Stationery,West,2,180,90
+DEMO-0009,2025-06-26,Mouse,Electronics,East,1,750,420
+DEMO-0010,2025-10-02,Planner,Stationery,North,7,350,190
+DEMO-0011,2025-10-10,Pen Set,Stationery,East,6,180,90
+DEMO-0012,2025-12-27,Water Bottle,Home,North,1,450,250
+DEMO-0013,2025-05-29,Water Bottle,Home,North,4,450,250
+DEMO-0014,2025-07-14,Pen Set,Stationery,East,8,180,90
+DEMO-0015,2025-03-25,Mouse,Electronics,East,6,750,420
+DEMO-0016,2025-12-10,Water Bottle,Home,East,2,450,250
+DEMO-0017,2025-10-01,Desk Lamp,Home,South,3,850,510
+DEMO-0018,2025-07-14,Planner,Stationery,East,4,350,190
+DEMO-0019,2025-01-29,Mouse,Electronics,South,1,750,420
+DEMO-0020,2025-07-25,Mouse,Electronics,East,2,750,420
+DEMO-0021,2025-10-18,Water Bottle,Home,East,4,450,250
+DEMO-0022,2025-07-22,Planner,Stationery,West,3,350,190
+DEMO-0023,2025-03-13,USB Cable,Electronics,South,5,299,150
+DEMO-0024,2025-10-26,Headphones,Electronics,West,6,1200,800
+DEMO-0025,2025-03-12,Water Bottle,Home,West,2,450,250
+DEMO-0026,2025-02-26,Notebook,Stationery,South,3,120,65
+DEMO-0027,2025-11-02,Headphones,Electronics,North,7,1200,800
+DEMO-0028,2025-11-02,Headphones,Electronics,West,5,1200,800
+DEMO-0029,2025-12-15,Notebook,Stationery,North,5,120,65
+DEMO-0030,2025-02-27,Mouse,Electronics,East,7,750,420
+DEMO-0031,2025-08-21,Desk Lamp,Home,North,5,850,510
+DEMO-0032,2025-09-17,Desk Lamp,Home,North,5,850,510
+DEMO-0033,2025-03-20,Water Bottle,Home,East,3,450,250
+DEMO-0034,2025-11-03,Notebook,Stationery,East,8,120,65
+DEMO-0035,2025-02-27,Notebook,Stationery,East,5,120,65
+DEMO-0036,2025-01-30,Water Bottle,Home,South,2,450,250
+DEMO-0037,2025-09-06,Pen Set,Stationery,North,3,180,90
+DEMO-0038,2025-12-04,Desk Lamp,Home,West,3,850,510
+DEMO-0039,2025-09-28,USB Cable,Electronics,West,4,299,150
+DEMO-0040,2025-06-09,Water Bottle,Home,West,6,450,250
+DEMO-0041,2025-09-22,Planner,Stationery,West,2,350,190
+DEMO-0042,2025-04-26,Water Bottle,Home,North,6,450,250
+DEMO-0043,2025-10-29,Notebook,Stationery,South,4,120,65
+DEMO-0044,2025-02-06,Notebook,Stationery,North,4,120,65
+DEMO-0045,2025-01-17,Pen Set,Stationery,East,2,180,90
+DEMO-0046,2025-05-23,Water Bottle,Home,West,4,450,250
+DEMO-0047,2025-10-20,Desk Lamp,Home,West,4,850,510
+DEMO-0048,2025-07-28,Planner,Stationery,South,2,350,190
+DEMO-0049,2025-12-04,Pen Set,Stationery,West,6,180,90
+DEMO-0050,2025-07-30,Headphones,Electronics,West,1,1200,800
+DEMO-0051,2025-02-01,Pen Set,Stationery,West,6,180,90
+DEMO-0052,2025-05-08,Pen Set,Stationery,South,4,180,90
+DEMO-0053,2025-03-13,Planner,Stationery,West,3,350,190
+DEMO-0054,2025-08-25,USB Cable,Electronics,South,2,299,150
+DEMO-0055,2025-10-09,Planner,Stationery,North,1,350,190
+DEMO-0056,2025-02-17,Notebook,Stationery,South,3,120,65
+DEMO-0057,2025-09-06,Headphones,Electronics,West,4,1200,800
+DEMO-0058,2025-01-31,Headphones,Electronics,South,7,1200,800
+DEMO-0059,2025-07-19,Notebook,Stationery,East,8,120,65
+DEMO-0060,2025-08-05,USB Cable,Electronics,West,3,299,150
+DEMO-0061,2025-06-01,Water Bottle,Home,South,1,450,250
+DEMO-0062,2025-06-10,Notebook,Stationery,North,1,120,65
+DEMO-0063,2025-09-15,Planner,Stationery,South,1,350,190
+DEMO-0064,2025-04-06,Pen Set,Stationery,North,2,180,90
+DEMO-0065,2025-07-26,Water Bottle,Home,North,4,450,250
+DEMO-0066,2025-11-14,Notebook,Stationery,North,7,120,65
+DEMO-0067,2025-05-14,Mouse,Electronics,South,6,750,420
+DEMO-0068,2025-05-16,Water Bottle,Home,West,3,450,250
+DEMO-0069,2025-08-23,USB Cable,Electronics,East,2,299,150
+DEMO-0070,2025-08-23,Notebook,Stationery,North,2,120,65
+DEMO-0071,2025-09-17,Water Bottle,Home,East,3,450,250
+DEMO-0072,2025-02-05,Mouse,Electronics,South,6,750,420
+DEMO-0073,2025-03-22,USB Cable,Electronics,West,5,299,150
+DEMO-0074,2025-12-08,Notebook,Stationery,East,2,120,65
+DEMO-0075,2025-05-16,Desk Lamp,Home,North,2,850,510
+DEMO-0076,2025-05-20,Desk Lamp,Home,East,4,850,510
+DEMO-0077,2025-04-15,Mouse,Electronics,East,8,750,420
+DEMO-0078,2025-01-27,USB Cable,Electronics,North,7,299,150
+DEMO-0079,2025-01-23,USB Cable,Electronics,North,6,299,150
+DEMO-0080,2025-11-23,Desk Lamp,Home,East,3,850,510
+DEMO-0081,2025-10-10,Planner,Stationery,West,1,350,190
+DEMO-0082,2025-02-08,Pen Set,Stationery,South,1,180,90
+DEMO-0083,2025-10-26,Mouse,Electronics,South,7,750,420
+DEMO-0084,2025-01-22,Desk Lamp,Home,East,6,850,510
+DEMO-0085,2025-07-03,Notebook,Stationery,South,4,120,65
+DEMO-0086,2025-07-01,Pen Set,Stationery,West,3,180,90
+DEMO-0087,2025-03-25,Water Bottle,Home,South,7,450,250
+DEMO-0088,2025-04-02,Notebook,Stationery,East,7,120,65
+DEMO-0089,2025-05-17,Water Bottle,Home,South,2,450,250
+DEMO-0090,2025-01-20,Headphones,Electronics,West,4,1200,800
+DEMO-0091,2025-08-24,Water Bottle,Home,East,5,450,250
+DEMO-0092,2025-04-25,Water Bottle,Home,North,4,450,250
+DEMO-0093,2025-06-18,Headphones,Electronics,East,2,1200,800
+DEMO-0094,2025-06-29,USB Cable,Electronics,West,6,299,150
+DEMO-0095,2025-03-01,Notebook,Stationery,East,3,120,65
+DEMO-0096,2025-01-20,USB Cable,Electronics,North,7,299,150
+DEMO-0097,2025-06-10,Mouse,Electronics,West,2,750,420
+DEMO-0098,2025-10-23,Headphones,Electronics,South,5,1200,800
+DEMO-0099,2025-12-29,Notebook,Stationery,West,1,120,65
+DEMO-0100,2025-07-06,Water Bottle,Home,West,2,450,250
+DEMO-0101,2025-11-16,Mouse,Electronics,East,2,750,420
+DEMO-0102,2025-09-17,USB Cable,Electronics,East,7,299,150
+DEMO-0103,2025-07-26,Mouse,Electronics,East,3,750,420
+DEMO-0104,2025-08-04,Water Bottle,Home,West,3,450,250
+DEMO-0105,2025-07-27,USB Cable,Electronics,North,5,299,150
+DEMO-0106,2025-04-18,USB Cable,Electronics,West,6,299,150
+DEMO-0107,2025-08-15,Planner,Stationery,West,4,350,190
+DEMO-0108,2025-03-28,Planner,Stationery,North,5,350,190
+DEMO-0109,2025-02-17,Mouse,Electronics,South,5,750,420
+DEMO-0110,2025-04-12,Water Bottle,Home,South,1,450,250
+DEMO-0111,2025-05-06,Notebook,Stationery,West,2,120,65
+DEMO-0112,2025-08-01,Planner,Stationery,South,7,350,190
+DEMO-0113,2025-07-24,Planner,Stationery,South,3,350,190
+DEMO-0114,2025-02-24,Notebook,Stationery,West,4,120,65
+DEMO-0115,2025-12-23,Desk Lamp,Home,West,1,850,510
+DEMO-0116,2025-03-04,Water Bottle,Home,West,3,450,250
+DEMO-0117,2025-12-08,Planner,Stationery,East,8,350,190
+DEMO-0118,2025-10-08,Headphones,Electronics,West,3,1200,800
+DEMO-0119,2025-08-19,Planner,Stationery,East,4,350,190
+DEMO-0120,2025-09-24,USB Cable,Electronics,West,4,299,150
+DEMO-0121,2025-08-14,USB Cable,Electronics,North,5,299,150
+DEMO-0122,2025-05-20,Water Bottle,Home,East,6,450,250
+DEMO-0123,2025-03-12,Pen Set,Stationery,South,4,180,90
+DEMO-0124,2025-12-22,Headphones,Electronics,South,4,1200,800
+DEMO-0125,2025-08-01,Pen Set,Stationery,West,6,180,90
+DEMO-0126,2025-08-01,Planner,Stationery,North,4,350,190
+DEMO-0127,2025-07-19,Headphones,Electronics,North,7,1200,800
+DEMO-0128,2025-01-04,Planner,Stationery,East,5,350,190
+DEMO-0129,2025-08-03,Headphones,Electronics,South,8,1200,800
+DEMO-0130,2025-05-20,Water Bottle,Home,West,8,450,250
+DEMO-0131,2025-07-19,Notebook,Stationery,East,7,120,65
+DEMO-0132,2025-08-28,Desk Lamp,Home,South,1,850,510
+DEMO-0133,2025-10-31,Headphones,Electronics,North,2,1200,800
+DEMO-0134,2025-03-11,Headphones,Electronics,West,3,1200,800
+DEMO-0135,2025-05-14,Notebook,Stationery,West,6,120,65
+DEMO-0136,2025-08-21,Water Bottle,Home,East,6,450,250
+DEMO-0137,2025-05-23,Headphones,Electronics,West,5,1200,800
+DEMO-0138,2025-08-29,Pen Set,Stationery,North,1,180,90
+DEMO-0139,2025-04-25,Mouse,Electronics,North,1,750,420
+DEMO-0140,2025-05-07,Notebook,Stationery,South,1,120,65
+DEMO-0141,2025-05-03,Desk Lamp,Home,South,8,850,510
+DEMO-0142,2025-10-16,Pen Set,Stationery,South,8,180,90
+DEMO-0143,2025-07-08,USB Cable,Electronics,South,2,299,150
+DEMO-0144,2025-06-09,Desk Lamp,Home,North,1,850,510
+DEMO-0145,2025-10-22,USB Cable,Electronics,West,7,299,150
+DEMO-0146,2025-02-08,Water Bottle,Home,South,2,450,250
+DEMO-0147,2025-12-17,USB Cable,Electronics,North,1,299,150
+DEMO-0148,2025-09-30,Mouse,Electronics,West,6,750,420
+DEMO-0149,2025-09-17,Pen Set,Stationery,East,1,180,90
+DEMO-0150,2025-09-08,Headphones,Electronics,North,7,1200,800
+DEMO-0151,2025-11-22,Mouse,Electronics,West,3,750,420
+DEMO-0152,2025-04-01,Headphones,Electronics,East,8,1200,800
+DEMO-0153,2025-08-12,Planner,Stationery,East,6,350,190
+DEMO-0154,2025-02-14,Water Bottle,Home,East,8,450,250
+DEMO-0155,2025-08-26,Water Bottle,Home,West,6,450,250
+DEMO-0156,2025-09-11,Notebook,Stationery,East,3,120,65
+DEMO-0157,2025-04-19,Planner,Stationery,East,5,350,190
+DEMO-0158,2025-05-24,Mouse,Electronics,East,1,750,420
+DEMO-0159,2025-02-13,Water Bottle,Home,South,7,450,250
+DEMO-0160,2025-10-12,Planner,Stationery,South,8,350,190
+DEMO-0161,2025-08-18,Planner,Stationery,North,2,350,190
+DEMO-0162,2025-04-24,USB Cable,Electronics,West,4,299,150
+DEMO-0163,2025-12-06,USB Cable,Electronics,East,8,299,150
+DEMO-0164,2025-08-06,Mouse,Electronics,East,6,750,420
+DEMO-0165,2025-05-19,Planner,Stationery,East,5,350,190
+DEMO-0166,2025-03-03,Water Bottle,Home,South,6,450,250
+DEMO-0167,2025-10-02,Pen Set,Stationery,South,4,180,90
+DEMO-0168,2025-09-05,Water Bottle,Home,East,5,450,250
+DEMO-0169,2025-04-10,Pen Set,Stationery,East,4,180,90
+DEMO-0170,2025-04-02,Mouse,Electronics,East,1,750,420
+DEMO-0171,2025-05-21,Desk Lamp,Home,North,1,850,510
+DEMO-0172,2025-12-24,USB Cable,Electronics,South,8,299,150
+DEMO-0173,2025-01-07,Pen Set,Stationery,East,8,180,90
+DEMO-0174,2025-08-14,Planner,Stationery,East,3,350,190
+DEMO-0175,2025-05-10,Notebook,Stationery,West,2,120,65
+DEMO-0176,2025-07-25,Pen Set,Stationery,West,2,180,90
+DEMO-0177,2025-03-19,Notebook,Stationery,South,5,120,65
+DEMO-0178,2025-05-08,Pen Set,Stationery,North,7,180,90
+DEMO-0179,2025-09-25,Water Bottle,Home,West,8,450,250
+DEMO-0180,2025-06-02,Planner,Stationery,West,5,350,190
+DEMO-0181,2025-11-09,Notebook,Stationery,North,4,120,65
+DEMO-0182,2025-05-16,Water Bottle,Home,North,3,450,250
+DEMO-0183,2025-03-30,Water Bottle,Home,North,3,450,250
+DEMO-0184,2025-07-29,Notebook,Stationery,West,8,120,65
+DEMO-0185,2025-01-17,USB Cable,Electronics,South,5,299,150
+DEMO-0186,2025-12-26,USB Cable,Electronics,West,2,299,150
+DEMO-0187,2025-05-16,Water Bottle,Home,South,7,450,250
+DEMO-0188,2025-10-06,Pen Set,Stationery,South,3,180,90
+DEMO-0189,2025-03-14,USB Cable,Electronics,North,1,299,150
+DEMO-0190,2025-06-07,Desk Lamp,Home,East,8,850,510
+DEMO-0191,2025-08-28,Pen Set,Stationery,East,7,180,90
+DEMO-0192,2025-09-14,USB Cable,Electronics,West,8,299,150
+DEMO-0193,2025-11-03,Pen Set,Stationery,North,7,180,90
+DEMO-0194,2025-11-06,Mouse,Electronics,East,1,750,420
+DEMO-0195,2025-04-28,Pen Set,Stationery,North,5,180,90
+DEMO-0196,2025-03-31,Notebook,Stationery,West,8,120,65
+DEMO-0197,2025-04-03,USB Cable,Electronics,West,8,299,150
+DEMO-0198,2025-08-29,Pen Set,Stationery,East,7,180,90
+DEMO-0199,2025-06-14,Mouse,Electronics,North,3,750,420
+DEMO-0200,2025-07-30,Mouse,Electronics,West,5,750,420
+DEMO-0201,2025-10-09,Headphones,Electronics,North,8,1200,800
+DEMO-0202,2025-06-11,Pen Set,Stationery,East,6,180,90
+DEMO-0203,2025-07-26,Pen Set,Stationery,North,8,180,90
+DEMO-0204,2025-01-28,Headphones,Electronics,South,6,1200,800
+DEMO-0205,2025-11-17,Planner,Stationery,West,1,350,190
+DEMO-0206,2025-05-17,Water Bottle,Home,South,5,450,250
+DEMO-0207,2025-12-24,Planner,Stationery,West,2,350,190
+DEMO-0208,2025-11-19,Notebook,Stationery,South,3,120,65
+DEMO-0209,2025-10-10,USB Cable,Electronics,North,7,299,150
+DEMO-0210,2025-04-26,Pen Set,Stationery,North,8,180,90
+DEMO-0211,2025-11-28,Pen Set,Stationery,South,8,180,90
+DEMO-0212,2025-09-18,USB Cable,Electronics,East,7,299,150
+DEMO-0213,2025-08-30,Planner,Stationery,South,8,350,190
+DEMO-0214,2025-07-16,Desk Lamp,Home,South,3,850,510
+DEMO-0215,2025-05-22,Pen Set,Stationery,West,6,180,90
+DEMO-0216,2025-01-02,USB Cable,Electronics,East,5,299,150
+DEMO-0217,2025-03-18,Planner,Stationery,West,8,350,190
+DEMO-0218,2025-06-20,Mouse,Electronics,West,8,750,420
+DEMO-0219,2025-04-07,Mouse,Electronics,South,7,750,420
+DEMO-0220,2025-07-30,Water Bottle,Home,North,6,450,250
+DEMO-0221,2025-12-28,Planner,Stationery,West,7,350,190
+DEMO-0222,2025-09-11,Desk Lamp,Home,North,3,850,510
+DEMO-0223,2025-02-21,Mouse,Electronics,West,2,750,420
+DEMO-0224,2025-01-08,Planner,Stationery,South,7,350,190
+DEMO-0225,2025-02-08,Desk Lamp,Home,West,5,850,510
+DEMO-0226,2025-11-16,Mouse,Electronics,West,2,750,420
+DEMO-0227,2025-12-12,Mouse,Electronics,West,6,750,420
+DEMO-0228,2025-10-05,Planner,Stationery,North,2,350,190
+DEMO-0229,2025-11-20,Water Bottle,Home,East,4,450,250
+DEMO-0230,2025-08-11,Pen Set,Stationery,North,2,180,90
+DEMO-0231,2025-03-27,Planner,Stationery,East,1,350,190
+DEMO-0232,2025-06-16,Notebook,Stationery,North,5,120,65
+DEMO-0233,2025-07-11,Mouse,Electronics,West,3,750,420
+DEMO-0234,2025-09-29,Water Bottle,Home,West,3,450,250
+DEMO-0235,2025-03-31,Desk Lamp,Home,North,7,850,510
+DEMO-0236,2025-09-12,Water Bottle,Home,South,4,450,250
+DEMO-0237,2025-11-23,Planner,Stationery,East,8,350,190
+DEMO-0238,2025-12-08,USB Cable,Electronics,North,8,299,150
+DEMO-0239,2025-12-13,USB Cable,Electronics,South,2,299,150
+DEMO-0240,2025-06-26,Planner,Stationery,East,7,350,190
+DEMO-0241,2025-08-22,USB Cable,Electronics,East,4,299,150
+DEMO-0242,2025-09-05,Headphones,Electronics,North,4,1200,800
+DEMO-0243,2025-10-20,Headphones,Electronics,East,5,1200,800
+DEMO-0244,2025-01-12,USB Cable,Electronics,West,5,299,150
+DEMO-0245,2025-10-17,Notebook,Stationery,North,8,120,65
+DEMO-0246,2025-04-28,USB Cable,Electronics,East,4,299,150
+DEMO-0247,2025-11-14,Water Bottle,Home,East,3,450,250
+DEMO-0248,2025-11-18,Pen Set,Stationery,North,5,180,90
+DEMO-0249,2025-01-18,Planner,Stationery,East,3,350,190
+DEMO-0250,2025-06-01,Pen Set,Stationery,East,7,180,90
+DEMO-0251,2025-04-13,Desk Lamp,Home,South,6,850,510
+DEMO-0252,2025-03-26,USB Cable,Electronics,East,8,299,150
+DEMO-0253,2025-06-23,USB Cable,Electronics,North,8,299,150
+DEMO-0254,2025-03-14,Pen Set,Stationery,South,7,180,90
+DEMO-0255,2025-02-16,Mouse,Electronics,West,1,750,420
+DEMO-0256,2025-10-02,USB Cable,Electronics,North,8,299,150
+DEMO-0257,2025-12-11,Mouse,Electronics,East,7,750,420
+DEMO-0258,2025-02-25,Mouse,Electronics,South,8,750,420
+DEMO-0259,2025-11-14,Notebook,Stationery,East,4,120,65
+DEMO-0260,2025-11-22,Pen Set,Stationery,West,5,180,90
+DEMO-0261,2025-03-01,Headphones,Electronics,South,1,1200,800
+DEMO-0262,2025-06-05,Notebook,Stationery,West,2,120,65
+DEMO-0263,2025-05-01,Pen Set,Stationery,South,7,180,90
+DEMO-0264,2025-07-09,Planner,Stationery,West,3,350,190
+DEMO-0265,2025-12-02,Headphones,Electronics,North,8,1200,800
+DEMO-0266,2025-05-24,Headphones,Electronics,North,6,1200,800
+DEMO-0267,2025-08-16,Water Bottle,Home,West,4,450,250
+DEMO-0268,2025-02-20,Mouse,Electronics,East,6,750,420
+DEMO-0269,2025-07-23,Notebook,Stationery,East,4,120,65
+DEMO-0270,2025-08-21,Pen Set,Stationery,North,4,180,90
+DEMO-0271,2025-01-26,Notebook,Stationery,East,4,120,65
+DEMO-0272,2025-10-17,Desk Lamp,Home,South,2,850,510
+DEMO-0273,2025-10-28,Water Bottle,Home,South,4,450,250
+DEMO-0274,2025-03-17,Mouse,Electronics,North,5,750,420
+DEMO-0275,2025-03-08,Desk Lamp,Home,East,3,850,510
+DEMO-0276,2025-12-05,Pen Set,Stationery,North,3,180,90
+DEMO-0277,2025-07-03,Notebook,Stationery,South,6,120,65
+DEMO-0278,2025-03-31,Notebook,Stationery,East,1,120,65
+DEMO-0279,2025-08-04,Desk Lamp,Home,North,2,850,510
+DEMO-0280,2025-08-18,Planner,Stationery,East,2,350,190
+DEMO-0281,2025-09-15,Planner,Stationery,South,1,350,190
+DEMO-0282,2025-08-23,USB Cable,Electronics,North,1,299,150
+DEMO-0283,2025-07-25,Planner,Stationery,West,2,350,190
+DEMO-0284,2025-12-31,Planner,Stationery,West,2,350,190
+DEMO-0285,2025-06-14,Pen Set,Stationery,South,2,180,90
+DEMO-0286,2025-05-21,Desk Lamp,Home,East,7,850,510
+DEMO-0287,2025-08-21,USB Cable,Electronics,West,2,299,150
+DEMO-0288,2025-12-02,Pen Set,Stationery,South,7,180,90
+DEMO-0289,2025-04-27,Planner,Stationery,West,6,350,190
+DEMO-0290,2025-07-24,Planner,Stationery,West,2,350,190
+DEMO-0291,2025-08-07,Mouse,Electronics,East,5,750,420
+DEMO-0292,2025-03-20,Mouse,Electronics,West,2,750,420
+DEMO-0293,2025-02-13,Pen Set,Stationery,North,7,180,90
+DEMO-0294,2025-07-10,Pen Set,Stationery,South,1,180,90
+DEMO-0295,2025-12-10,Mouse,Electronics,North,7,750,420
+DEMO-0296,2025-12-07,Mouse,Electronics,West,1,750,420
+DEMO-0297,2025-11-04,USB Cable,Electronics,East,6,299,150
+DEMO-0298,2025-10-23,Pen Set,Stationery,South,3,180,90
+DEMO-0299,2025-04-25,Planner,Stationery,North,6,350,190
+DEMO-0300,2025-02-28,Mouse,Electronics,East,4,750,420
